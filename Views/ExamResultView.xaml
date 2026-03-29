@@ -1,0 +1,227 @@
+<Window x:Class="QuizzApp.Views.ExamResultView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:QuizzApp.ViewModels"
+        Title="Kết quả thi - AI Explanation" Height="750" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    
+    <Window.Resources>
+        <!-- Converter để ẩn/hiện loading indicator -->
+        <BooleanToVisibilityConverter x:Key="BoolToVisConverter"/>
+    </Window.Resources>
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#4CAF50" Padding="30">
+            <StackPanel HorizontalAlignment="Center">
+                <TextBlock Text="🎉 KẾT QUẢ BÀI THI 🎉" FontSize="28" FontWeight="Bold" 
+                           Foreground="White" HorizontalAlignment="Center"/>
+                <TextBlock Text="{Binding ExamName}" FontSize="16" 
+                           Foreground="White" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Content -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="20">
+            <StackPanel>
+                <!-- Điểm số -->
+                <Border Background="White" CornerRadius="15" Padding="30" Margin="0,0,0,20"
+                        BorderBrush="#4CAF50" BorderThickness="2">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Column="0" HorizontalAlignment="Center">
+                            <TextBlock Text="Điểm số" FontSize="16" Foreground="#666" HorizontalAlignment="Center"/>
+                            <TextBlock Text="{Binding Score, StringFormat=F1}" FontSize="48" FontWeight="Bold" 
+                                       Foreground="#4CAF50" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <Border Grid.Column="1" Width="2" Background="#E0E0E0" Margin="20,0"/>
+
+                        <StackPanel Grid.Column="2" HorizontalAlignment="Center">
+                            <TextBlock Text="Xếp loại" FontSize="16" Foreground="#666" HorizontalAlignment="Center"/>
+                            <TextBlock Text="{Binding Grade}" FontSize="28" FontWeight="Bold" 
+                                       Foreground="{Binding GradeBrush}" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- Thống kê -->
+                <Border Background="White" CornerRadius="10" Padding="20" Margin="0,0,0,20">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Column="0">
+                            <TextBlock Text="✅ Đúng" FontSize="14" Foreground="#666" HorizontalAlignment="Center"/>
+                            <TextBlock Text="{Binding CorrectAnswers}" FontSize="24" FontWeight="Bold" 
+                                       Foreground="#4CAF50" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="1">
+                            <TextBlock Text="❌ Sai" FontSize="14" Foreground="#666" HorizontalAlignment="Center"/>
+                            <TextBlock Text="{Binding WrongAnswers}" FontSize="24" FontWeight="Bold" 
+                                       Foreground="#F44336" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="2">
+                            <TextBlock Text="⏱ Thời gian" FontSize="14" Foreground="#666" HorizontalAlignment="Center"/>
+                            <TextBlock Text="{Binding TimeSpent}" FontSize="24" FontWeight="Bold" 
+                                       Foreground="#2196F3" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- Chi tiết đáp án với AI Explanation -->
+                <Border Background="White" CornerRadius="10" Padding="20" 
+                        Visibility="{Binding AnswerDetailsVisibility}">
+                    <StackPanel>
+                        <TextBlock Text="CHI TIẾT ĐÁP ÁN VÀ GIẢI THÍCH" FontSize="18" FontWeight="Bold" 
+                                   Foreground="#2196F3" Margin="0,0,0,15"/>
+                        
+                        <ListView ItemsSource="{Binding QuestionResults}" BorderThickness="0"
+                                  SelectionMode="Single">
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Background="#F9F9F9" CornerRadius="8" Padding="20" Margin="0,5,0,10"
+                                            BorderBrush="#E0E0E0" BorderThickness="1"
+                                            MouseLeftButtonDown="QuestionItem_Click"
+                                            Tag="{Binding}">
+                                        <StackPanel>
+                                            <!-- Câu hỏi -->
+                                            <TextBlock Text="{Binding QuestionText}" FontWeight="Bold" FontSize="15"
+                                                       TextWrapping="Wrap" Margin="0,0,0,15"/>
+                                            
+                                            <!-- Đáp án -->
+                                            <Grid Margin="0,0,0,15">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                    <ColumnDefinition Width="*"/>
+                                                </Grid.ColumnDefinitions>
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="Auto"/>
+                                                    <RowDefinition Height="Auto"/>
+                                                    <RowDefinition Height="Auto"/>
+                                                </Grid.RowDefinitions>
+
+                                                <TextBlock Grid.Row="0" Grid.Column="0" Text="📝 Câu trả lời của bạn: " 
+                                                           Foreground="#666" Margin="0,0,10,8" FontSize="13"/>
+                                                <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding SelectedAnswer}" 
+                                                           FontWeight="SemiBold" Margin="0,0,0,8" FontSize="13"/>
+
+                                                <TextBlock Grid.Row="1" Grid.Column="0" Text="✅ Đáp án đúng: " 
+                                                           Foreground="#666" Margin="0,0,10,8" FontSize="13"/>
+                                                <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding CorrectAnswer}" 
+                                                           Foreground="#4CAF50" FontWeight="SemiBold" Margin="0,0,0,8" FontSize="13"/>
+
+                                                <TextBlock Grid.Row="2" Grid.Column="0" Text="🎯 Kết quả: " 
+                                                           Foreground="#666" Margin="0,0,10,0" FontSize="13"/>
+                                                <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding ResultText}" 
+                                                           Foreground="{Binding ResultColor}" FontWeight="Bold" FontSize="13"/>
+                                            </Grid>
+
+                                            <!-- Nút AI (hiện khi click vào câu hỏi) -->
+                                            <Button Content="🤖 Xem giải thích AI cho câu này"
+                                                    Click="LoadAiForQuestion_Click"
+                                                    Tag="{Binding}"
+                                                    Background="#FF5722" Foreground="White"
+                                                    FontSize="14" FontWeight="SemiBold"
+                                                    Height="40" BorderThickness="0"
+                                                    Cursor="Hand" Margin="0,0,0,10"
+                                                    Visibility="{Binding ShowAiButton, Converter={StaticResource BoolToVisConverter}}">
+                                                <Button.Style>
+                                                    <Style TargetType="Button">
+                                                        <Setter Property="Template">
+                                                            <Setter.Value>
+                                                                <ControlTemplate TargetType="Button">
+                                                                    <Border Background="{TemplateBinding Background}"
+                                                                            CornerRadius="8" Padding="10">
+                                                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                                                    </Border>
+                                                                </ControlTemplate>
+                                                            </Setter.Value>
+                                                        </Setter>
+                                                        <Style.Triggers>
+                                                            <Trigger Property="IsMouseOver" Value="True">
+                                                                <Setter Property="Background" Value="#E64A19"/>
+                                                            </Trigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </Button.Style>
+                                            </Button>
+
+                                            <!-- Loading indicator cho câu này -->
+                                            <StackPanel Visibility="{Binding IsLoadingSingle, Converter={StaticResource BoolToVisConverter}}"
+                                                        HorizontalAlignment="Center" Margin="0,10,0,10">
+                                                <ProgressBar IsIndeterminate="True" Height="6" Width="200"/>
+                                                <TextBlock Text="Đang tải giải thích..." 
+                                                           FontSize="12" Foreground="#666" 
+                                                           HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                                            </StackPanel>
+
+                                            <!-- AI Explanation (chỉ hiện khi đã load) -->
+                                            <Border Background="#FFF9E6" CornerRadius="5" Padding="15" 
+                                                    BorderBrush="#FFD54F" BorderThickness="1"
+                                                    Visibility="{Binding IsExplanationLoaded, Converter={StaticResource BoolToVisConverter}}">
+                                                <StackPanel>
+                                                    <TextBlock Text="🤖 Giải thích từ AI:" FontWeight="Bold" 
+                                                               Foreground="#F57C00" Margin="0,0,0,8" FontSize="14"/>
+                                                    <TextBlock Text="{Binding AiExplanation}" 
+                                                               TextWrapping="Wrap" 
+                                                               Foreground="#424242" 
+                                                               LineHeight="22" FontSize="13"/>
+                                                </StackPanel>
+                                            </Border>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Footer -->
+        <Border Grid.Row="2" Background="White" BorderBrush="#CCCCCC" BorderThickness="0,1,0,0" Padding="20">
+            <Button Content="Đóng" Width="150" Height="45"
+                    Command="{Binding CloseCommand}"
+                    Background="#2196F3" Foreground="White" FontWeight="Bold" FontSize="16"
+                    BorderThickness="0" Cursor="Hand" HorizontalAlignment="Center">
+                <Button.Style>
+                    <Style TargetType="Button">
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Background="{TemplateBinding Background}"
+                                            CornerRadius="8" Padding="15">
+                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                        <Style.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#1976D2"/>
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </Button.Style>
+            </Button>
+        </Border>
+    </Grid>
+</Window>

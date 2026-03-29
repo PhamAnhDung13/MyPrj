@@ -1,0 +1,61 @@
+<Window x:Class="QuizzApp.ResultDetail"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Chi tiết kết quả" Height="450" Width="800"
+        WindowStartupLocation="CenterScreen"
+         WindowState="Maximized"
+        Background="#1E1E2E">
+
+    <Grid>
+        <StackPanel Margin="10">
+            <TextBlock Text="📋 Chi tiết kết quả"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Foreground="#34D399"
+                       Margin="0,0,0,15"/>
+
+            <DataGrid x:Name="dgResults"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      SelectionUnit="FullRow"
+                      Margin="0,0,0,15"
+                      Background="#2A2A3C"
+                      Foreground="White"
+                      AlternatingRowBackground="#1E293B"
+                      GridLinesVisibility="Horizontal"
+                      HorizontalGridLinesBrush="#444"
+                      RowBackground="#2A2A3C"
+                      BorderBrush="#34D399"
+                      HeadersVisibility="Column"
+                      FontSize="14">
+
+                <!-- Header style -->
+                <DataGrid.ColumnHeaderStyle>
+                    <Style TargetType="DataGridColumnHeader">
+                        <Setter Property="Background" Value="Gray"/>
+                        <Setter Property="Foreground" Value="White"/>
+                        <Setter Property="FontWeight" Value="Bold"/>
+                        <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                    </Style>
+                </DataGrid.ColumnHeaderStyle>
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Câu hỏi" Binding="{Binding QuestionText}" Width="*"/>
+                    <DataGridTextColumn Header="Đáp án chọn" Binding="{Binding SelectedAnswer}" Width="200"/>
+                    <DataGridTextColumn Header="Đáp án đúng" Binding="{Binding CorrectAnswer}" Width="200"/>
+                    <DataGridCheckBoxColumn Header="Đúng?" Binding="{Binding IsCorrect}" Width="80" IsReadOnly="True"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <Button Content="Đóng"
+                    Width="120" Height="35"
+                    HorizontalAlignment="Center"
+                    Background="#34D399"
+                    Foreground="White"
+                    BorderThickness="0"
+                    Click="Close_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

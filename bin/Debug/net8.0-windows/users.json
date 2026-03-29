@@ -1,0 +1,362 @@
+[
+  {
+    "Username": "admin",
+    "Password": "12345",
+    "Role": "Admin",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4609487+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "dung",
+    "Password": "1234",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4609678+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "concac",
+    "Password": "1234567",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4609712+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "quanganhlon",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4609828+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "abc",
+    "Password": "123",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4609858+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anhdungne",
+    "Password": "13032006",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4609903+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anh",
+    "Password": "123456",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4609975+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "dung12",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610002+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anhdung",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610026+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anhdung123",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.461005+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "phamdung",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610075+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "dung13",
+    "Password": "1234",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.46101+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "dung26",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610123+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "dungday",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610146+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "bomay",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.461017+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "concacdmm",
+    "Password": "123456",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610195+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "conlon",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610222+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "dcumay",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610257+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anhdungnha",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.461029+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "concacdcum",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610318+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anhdungnua",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610345+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "caidmm",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.461037+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anhdungnha1",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610395+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "pad",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610417+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "concucac",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.461044+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "concacnhe",
+    "Password": "12345",
+    "Role": "User",
+    "Email": "",
+    "Gender": "",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610462+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "bodung",
+    "Password": "12345",
+    "Role": "Student",
+    "Email": "12345@gmail.com",
+    "Gender": "Male",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610484+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "lua dey",
+    "Password": "090909",
+    "Role": "Student",
+    "Email": "dsvh@gmail.com",
+    "Gender": "Male",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.461055+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "hehe",
+    "Password": "090909",
+    "Role": "Student",
+    "Email": "svfdc@gmail.com",
+    "Gender": "Male",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610586+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "lonmm",
+    "Password": "12345",
+    "Role": "\uD83C\uDF93 H\u1ECDc Sinh_Cap2",
+    "Email": "lonmm@gmail.com",
+    "Gender": "\uD83D\uDC68 Nam",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610632+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "phamdung13",
+    "Password": "12345",
+    "Role": "\uD83C\uDF93 H\u1ECDc Sinh_Cap1",
+    "Email": "anhdungx1303@gmail.com",
+    "Gender": "\uD83D\uDC68 Nam",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610774+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "loncumay",
+    "Password": "12345",
+    "Role": "\uD83C\uDF93 H\u1ECDc Sinh_Cap2",
+    "Email": "1234@gmail.com",
+    "Gender": "\uD83D\uDC69 N\u1EEF",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4610815+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "em1",
+    "Password": "12345",
+    "Role": "\uD83C\uDF93 H\u1ECDc Sinh_Cap1",
+    "Email": "12349@gmail.com",
+    "Gender": "\uD83D\uDC68 Nam",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4611525+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "lon",
+    "Password": "123456789",
+    "Role": "\uD83C\uDF93 H\u1ECDc Sinh_Cap3",
+    "Email": "anhdungnha@gmail.com",
+    "Gender": "\uD83D\uDC68 Nam",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4611584+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "anhlon",
+    "Password": "123456",
+    "Role": "\uD83D\uDC69\u200D\uD83C\uDFEB Gi\u00E1o Vi\u00EAn",
+    "Email": "lon@gmail.com",
+    "Gender": "\uD83D\uDC68 Nam",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T22:37:35.4611634+07:00",
+    "LastLoginDate": null
+  },
+  {
+    "Username": "taoday",
+    "Password": "123456",
+    "Role": "\uD83C\uDF93 H\u1ECDc Sinh_Cap1",
+    "Email": "anhdungne13@gmail.com",
+    "Gender": "\uD83C\uDFF3\uFE0F\u200D\u26A7\uFE0F Kh\u00E1c",
+    "IsActive": true,
+    "CreatedDate": "2025-10-24T23:10:59.8609669+07:00",
+    "LastLoginDate": "2025-10-25T15:14:09.0010766+07:00"
+  }
+]

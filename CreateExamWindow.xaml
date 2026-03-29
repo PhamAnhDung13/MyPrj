@@ -1,0 +1,169 @@
+<Window x:Class="QuizzApp.CreateExamWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tạo đề thi" Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#2196F3" Padding="20">
+            <TextBlock Text="TẠO ĐỀ THI MỚI" FontSize="24" FontWeight="Bold" 
+                       Foreground="White" HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Content -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="20">
+            <StackPanel>
+                <!-- Thông tin cơ bản -->
+                <Border Background="White" CornerRadius="10" Padding="20" Margin="0,0,0,15">
+                    <StackPanel>
+                        <TextBlock Text="THÔNG TIN ĐỀ THI" FontSize="18" FontWeight="Bold" 
+                                   Foreground="#2196F3" Margin="0,0,0,15"/>
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="20"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <!-- Tên đề thi -->
+                            <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,0,15">
+                                <TextBlock Text="Tên đề thi *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                                <TextBox x:Name="txtExamName" Height="35" Padding="10,8" FontSize="14"
+                                         BorderBrush="#CCCCCC" BorderThickness="1"/>
+                            </StackPanel>
+
+                            <!-- Môn học -->
+                            <StackPanel Grid.Row="0" Grid.Column="2" Margin="0,0,0,15">
+                                <TextBlock Text="Môn học *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                                <ComboBox x:Name="cmbSubject" Height="35" FontSize="14"
+                                          BorderBrush="#CCCCCC" BorderThickness="1"
+                                          SelectionChanged="CmbSubject_SelectionChanged"/>
+                            </StackPanel>
+
+                            <!-- Chủ đề -->
+                            <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,0,0,15">
+                                <TextBlock Text="Chủ đề *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                                <ComboBox x:Name="cmbTopic" Height="35" FontSize="14"
+                                          BorderBrush="#CCCCCC" BorderThickness="1"
+                                          SelectionChanged="CmbTopic_SelectionChanged"/>
+                            </StackPanel>
+
+                            <!-- Lớp -->
+                            <StackPanel Grid.Row="1" Grid.Column="2" Margin="0,0,0,15">
+                                <TextBlock Text="Lớp *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                                <ComboBox x:Name="cmbGrade" Height="35" FontSize="14"
+                                          BorderBrush="#CCCCCC" BorderThickness="1"
+                                          SelectionChanged="CmbGrade_SelectionChanged"/>
+                            </StackPanel>
+
+                            <!-- Thời gian làm bài -->
+                            <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,0,0,15">
+                                <TextBlock Text="Thời gian làm bài (phút) *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                                <TextBox x:Name="txtTimeLimit" Height="35" Padding="10,8" FontSize="14"
+                                         BorderBrush="#CCCCCC" BorderThickness="1" Text="30"/>
+                            </StackPanel>
+
+                            <!-- Chế độ thi -->
+                            <StackPanel Grid.Row="2" Grid.Column="2" Margin="0,0,0,15">
+                                <TextBlock Text="Chế độ thi *" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                                <ComboBox x:Name="cmbExamMode" Height="35" FontSize="14"
+                                          BorderBrush="#CCCCCC" BorderThickness="1" SelectedIndex="0">
+                                    <ComboBoxItem Content="OneTime - Thi 1 lần"/>
+                                    <ComboBoxItem Content="Practice - Luyện tập"/>
+                                </ComboBox>
+                            </StackPanel>
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Chọn câu hỏi -->
+                <Border Background="White" CornerRadius="10" Padding="20" Margin="0,0,0,15">
+                    <StackPanel>
+                        <Grid Margin="0,0,0,15">
+                            <StackPanel VerticalAlignment="Center">
+                                <TextBlock Text="DANH SÁCH CÂU HỎI" FontSize="18" FontWeight="Bold" 
+                                           Foreground="#2196F3"/>
+                                <TextBlock x:Name="txtQuestionInfo" Text="Chọn môn học, chủ đề và lớp để xem câu hỏi" 
+                                           FontSize="12" Foreground="#757575" Margin="0,5,0,0"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                <TextBlock Text="Số câu đã chọn: " VerticalAlignment="Center" FontWeight="SemiBold"/>
+                                <TextBlock x:Name="txtSelectedCount" Text="0" VerticalAlignment="Center" 
+                                           FontWeight="Bold" Foreground="#2196F3" FontSize="16"/>
+                                <TextBlock Text=" / " VerticalAlignment="Center" FontWeight="SemiBold" Margin="5,0"/>
+                                <TextBlock x:Name="txtTotalCount" Text="0" VerticalAlignment="Center" 
+                                           FontWeight="Bold" Foreground="#757575" FontSize="16"/>
+                            </StackPanel>
+                        </Grid>
+
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button x:Name="btnSelectAll" Content="Chọn tất cả" Width="120" Height="35"
+                                    Background="#4CAF50" Foreground="White" FontWeight="SemiBold"
+                                    BorderThickness="0" Cursor="Hand" Margin="0,0,5,0"
+                                    Click="BtnSelectAll_Click"/>
+                            <Button x:Name="btnImportExcel" Content="📥 Import Excel" Width="130" Height="35"
+                                    Background="#FF9800" Foreground="White" FontWeight="SemiBold"
+                                    BorderThickness="0" Cursor="Hand" Margin="5,0"
+                                    Click="BtnImportExcel_Click"/>
+                            <Button x:Name="btnExportExcel" Content="📤 Export Excel" Width="130" Height="35"
+                                    Background="#9C27B0" Foreground="White" FontWeight="SemiBold"
+                                    BorderThickness="0" Cursor="Hand" Margin="5,0"
+                                    Click="BtnExportExcel_Click"/>
+                            <Button x:Name="btnDownloadSample" Content="📄 Tải file mẫu" Width="130" Height="35"
+                                    Background="#607D8B" Foreground="White" FontWeight="SemiBold"
+                                    BorderThickness="0" Cursor="Hand" Margin="5,0,0,0"
+                                    Click="BtnDownloadSample_Click"/>
+                        </StackPanel>
+
+                        <ListView x:Name="lvQuestions" Height="300" BorderBrush="#CCCCCC" BorderThickness="1">
+                            <ListView.View>
+                                <GridView>
+                                    <GridViewColumn Width="50">
+                                        <GridViewColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <CheckBox IsChecked="{Binding IsSelected}" 
+                                                          Checked="QuestionCheckBox_Changed"
+                                                          Unchecked="QuestionCheckBox_Changed"/>
+                                            </DataTemplate>
+                                        </GridViewColumn.CellTemplate>
+                                    </GridViewColumn>
+                                    <GridViewColumn Header="Câu hỏi" Width="500" DisplayMemberBinding="{Binding Text}"/>
+                                    <GridViewColumn Header="Loại" Width="150" DisplayMemberBinding="{Binding QuestionType}"/>
+                                    <GridViewColumn Header="Số đáp án" Width="100" DisplayMemberBinding="{Binding Options.Count}"/>
+                                </GridView>
+                            </ListView.View>
+                        </ListView>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Footer -->
+        <Border Grid.Row="2" Background="White" BorderBrush="#CCCCCC" BorderThickness="0,1,0,0" Padding="20">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="btnCancel" Content="Hủy" Width="120" Height="40"
+                        Background="#757575" Foreground="White" FontWeight="SemiBold" FontSize="14"
+                        BorderThickness="0" Cursor="Hand" Margin="0,0,10,0"
+                        Click="BtnCancel_Click"/>
+                <Button x:Name="btnSave" Content="Lưu đề thi" Width="120" Height="40"
+                        Background="#2196F3" Foreground="White" FontWeight="SemiBold" FontSize="14"
+                        BorderThickness="0" Cursor="Hand"
+                        Click="BtnSave_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

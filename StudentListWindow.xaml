@@ -1,0 +1,52 @@
+<Window x:Class="WpfApp1.StudentListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Danh sách học sinh" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#0f172a"
+         WindowState="Maximized"
+        FontFamily="Segoe UI">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Danh sách học sinh"
+                   FontSize="26"
+                   FontWeight="Bold"
+                   Foreground="#e2e8f0"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,10"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBox x:Name="SearchBox" Width="280" Height="32" Margin="0,0,10,0" ToolTip="Tìm theo tên hoặc email"/>
+            <TextBlock Text="Lớp:" Foreground="#e2e8f0" VerticalAlignment="Center" Margin="10,0,6,0"/>
+            <ComboBox x:Name="LevelFilter" Width="120" Height="32" SelectionChanged="LevelFilter_SelectionChanged"/>
+            <TextBlock Text="Chủ đề:" Foreground="#e2e8f0" VerticalAlignment="Center" Margin="10,0,6,0"/>
+            <ComboBox x:Name="TopicFilter" Width="260" Height="32" SelectionChanged="TopicFilter_SelectionChanged"/>
+            <Button Content="Tìm" Width="100" Height="32" Margin="10,0,0,0" Click="Search_Click"/>
+            <Button Content="Làm mới" Width="100" Height="32" Margin="10,0,0,0" Click="Refresh_Click"/>
+        </StackPanel>
+
+        <ListView x:Name="StudentListView" Grid.Row="2" Background="#1e293b" Foreground="#e2e8f0" BorderThickness="0"
+                  MouseDoubleClick="StudentListView_MouseDoubleClick">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Tên người dùng" Width="200" DisplayMemberBinding="{Binding Username}"/>
+                    <GridViewColumn Header="Email" Width="240" DisplayMemberBinding="{Binding Email}"/>
+                    <GridViewColumn Header="Giới tính" Width="120" DisplayMemberBinding="{Binding Gender}"/>
+                    <GridViewColumn Header="Vai trò" Width="120" DisplayMemberBinding="{Binding Role}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <Grid Grid.Row="3">
+            <Button Content="⬅️ Quay lại" Width="120" Height="36" HorizontalAlignment="Left" Click="Back_Click"/>
+            <Button Content="🔍 Xem chi tiết" Width="140" Height="36" HorizontalAlignment="Right" Click="ViewDetail_Click"/>
+        </Grid>
+    </Grid>
+</Window>

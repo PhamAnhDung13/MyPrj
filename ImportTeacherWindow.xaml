@@ -1,0 +1,149 @@
+<Window x:Class="QuizzApp.ImportTeacherWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Import giáo viên từ Excel" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#FF5722" Padding="20">
+            <TextBlock Text="📥 IMPORT GIÁO VIÊN TỪ EXCEL" FontSize="24" FontWeight="Bold" 
+                       Foreground="White" HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Content -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="20">
+            <StackPanel>
+                <!-- Hướng dẫn -->
+                <Border Background="#FFF3E0" CornerRadius="10" Padding="20" Margin="0,0,0,20"
+                        BorderBrush="#FF9800" BorderThickness="2">
+                    <StackPanel>
+                        <TextBlock Text="📋 HƯỚNG DẪN" FontSize="16" FontWeight="Bold" 
+                                   Foreground="#FF6F00" Margin="0,0,0,10"/>
+                        <TextBlock TextWrapping="Wrap" Foreground="#5D4037">
+                            <Run Text="1. File Excel phải có định dạng: "/>
+                            <Run Text="TeacherCode | FullName | Username | Password | AllowedSubjects | GradeRange" FontWeight="Bold"/>
+                            <LineBreak/>
+                            <Run Text="2. AllowedSubjects: Các môn học phân cách bởi dấu phẩy (vd: toan,ly,hoa)"/>
+                            <LineBreak/>
+                            <Run Text="3. GradeRange: Khoảng lớp được phép (vd: 1-3, 4-5, 6-9)"/>
+                            <LineBreak/>
+                            <Run Text="4. Các bản ghi trùng mã giáo viên sẽ bị bỏ qua"/>
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <!-- Chọn file -->
+                <Border Background="White" CornerRadius="10" Padding="20" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="CHỌN FILE EXCEL" FontSize="18" FontWeight="Bold" 
+                                   Foreground="#FF5722" Margin="0,0,0,15"/>
+                        
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBox x:Name="txtFilePath" Grid.Column="0" Height="40" Padding="10" 
+                                     FontSize="14" IsReadOnly="True" Background="#F5F5F5"
+                                     BorderBrush="#CCCCCC" BorderThickness="1" VerticalContentAlignment="Center"/>
+                            
+                            <Button x:Name="btnBrowse" Grid.Column="1" Content="Chọn file..." Width="120" Height="40"
+                                    Background="#2196F3" Foreground="White" FontWeight="SemiBold"
+                                    BorderThickness="0" Cursor="Hand" Margin="10,0,0,0"
+                                    Click="BtnBrowse_Click"/>
+                            
+                            <Button x:Name="btnDownloadTemplate" Grid.Column="2" Content="Tải mẫu" Width="120" Height="40"
+                                    Background="#4CAF50" Foreground="White" FontWeight="SemiBold"
+                                    BorderThickness="0" Cursor="Hand" Margin="10,0,0,0"
+                                    Click="BtnDownloadTemplate_Click"/>
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Kết quả import -->
+                <Border x:Name="borderResult" Background="White" CornerRadius="10" Padding="20" 
+                        Visibility="Collapsed">
+                    <StackPanel>
+                        <TextBlock Text="KẾT QUẢ IMPORT" FontSize="18" FontWeight="Bold" 
+                                   Foreground="#FF5722" Margin="0,0,0,15"/>
+                        
+                        <Grid Margin="0,0,0,15">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Border Grid.Column="0" Background="#E8F5E9" CornerRadius="5" Padding="15" Margin="0,0,10,0">
+                                <StackPanel>
+                                    <TextBlock Text="✅ Thành công" FontSize="14" Foreground="#2E7D32" 
+                                               HorizontalAlignment="Center"/>
+                                    <TextBlock x:Name="txtSuccessCount" Text="0" FontSize="32" FontWeight="Bold" 
+                                               Foreground="#4CAF50" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Grid.Column="1" Background="#FFEBEE" CornerRadius="5" Padding="15" Margin="10,0,0,0">
+                                <StackPanel>
+                                    <TextBlock Text="❌ Lỗi" FontSize="14" Foreground="#C62828" 
+                                               HorizontalAlignment="Center"/>
+                                    <TextBlock x:Name="txtErrorCount" Text="0" FontSize="32" FontWeight="Bold" 
+                                               Foreground="#F44336" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+
+                        <!-- Danh sách lỗi -->
+                        <Border x:Name="borderErrors" Background="#FFEBEE" CornerRadius="5" Padding="15" 
+                                Visibility="Collapsed">
+                            <StackPanel>
+                                <TextBlock Text="Chi tiết lỗi:" FontWeight="Bold" Foreground="#C62828" 
+                                           Margin="0,0,0,10"/>
+                                <ScrollViewer MaxHeight="150" VerticalScrollBarVisibility="Auto">
+                                    <TextBlock x:Name="txtErrors" TextWrapping="Wrap" Foreground="#D32F2F"/>
+                                </ScrollViewer>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Danh sách giáo viên đã import -->
+                        <TextBlock Text="Danh sách giáo viên đã import:" FontWeight="Bold" 
+                                   Margin="0,15,0,10"/>
+                        <ListView x:Name="lvImportedTeachers" Height="200" BorderBrush="#CCCCCC" BorderThickness="1">
+                            <ListView.View>
+                                <GridView>
+                                    <GridViewColumn Header="Mã GV" Width="100" DisplayMemberBinding="{Binding TeacherCode}"/>
+                                    <GridViewColumn Header="Họ tên" Width="150" DisplayMemberBinding="{Binding FullName}"/>
+                                    <GridViewColumn Header="Username" Width="120" DisplayMemberBinding="{Binding Username}"/>
+                                    <GridViewColumn Header="Môn dạy" Width="200" DisplayMemberBinding="{Binding AllowedSubjectsStr}"/>
+                                    <GridViewColumn Header="Lớp" Width="80" DisplayMemberBinding="{Binding GradeRange}"/>
+                                </GridView>
+                            </ListView.View>
+                        </ListView>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Footer -->
+        <Border Grid.Row="2" Background="White" BorderBrush="#CCCCCC" BorderThickness="0,1,0,0" Padding="20">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="btnClose" Content="Đóng" Width="120" Height="40"
+                        Background="#757575" Foreground="White" FontWeight="SemiBold" FontSize="14"
+                        BorderThickness="0" Cursor="Hand" Margin="0,0,10,0"
+                        Click="BtnClose_Click"/>
+                <Button x:Name="btnImport" Content="Import" Width="120" Height="40"
+                        Background="#FF5722" Foreground="White" FontWeight="SemiBold" FontSize="14"
+                        BorderThickness="0" Cursor="Hand" IsEnabled="False"
+                        Click="BtnImport_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

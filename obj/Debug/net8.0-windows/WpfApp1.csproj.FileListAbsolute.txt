@@ -1,0 +1,228 @@
+z:\vscode\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.exe
+z:\vscode\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.dll
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\Leaderboard.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\LoginWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\MainWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\RegisterWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\Result.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\ResultDetail.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\SelectLevelWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\Leaderboard.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\LoginWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\MainWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\RegisterWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\Result.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\ResultDetail.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\SelectLevelWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.g.resources
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfoInputs.cache
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfo.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.CoreCompileInputs.cache
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.dll
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\refint\WpfApp1.dll
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.pdb
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.deps.json
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.runtimeconfig.json
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.pdb
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\ref\WpfApp1.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\ClosedXML.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\RBush.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.AssemblyReference.cache
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.Up2Date
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\QuestionBankWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\QuestionBankWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\AdminDashboardWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\TeacherDashboardWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\AdminDashboardWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\TeacherDashboardWindow.g.cs
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\EPPlus.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\EPPlus.Interfaces.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\System.Security.Cryptography.Xml.dll
+Z:\vscode\WpfApp1\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\ReviewWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\ReviewWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\StudentDetailWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\StudentListWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\StudentDetailWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\StudentListWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\AddQuestionWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\AddQuestionWindow.g.cs
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\ReviewHistoryWindow.baml
+Z:\vscode\WpfApp1\obj\Debug\net8.0-windows\ReviewHistoryWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\AddQuestionWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\AdminDashboardWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\Leaderboard.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\LoginWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\QuestionBankWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\RegisterWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\Result.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ResultDetail.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ReviewHistoryWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\SelectLevelWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\StudentDetailWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\StudentListWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\TeacherDashboardWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\AddQuestionWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\AdminDashboardWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\Leaderboard.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\LoginWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\QuestionBankWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\RegisterWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\Result.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ResultDetail.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ReviewHistoryWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ReviewWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\SelectLevelWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\StudentDetailWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\StudentListWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\TeacherDashboardWindow.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\refint\WpfApp1.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.pdb
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.exe
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.deps.json
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.runtimeconfig.json
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.pdb
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\Irony.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\bin\Debug\net8.0-windows\XLParser.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ReviewWindow.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.g.resources
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfoInputs.cache
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfo.cs
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.Up2Date
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ref\WpfApp1.dll
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ModernMessageBox.baml
+C:\Users\QUANGANH\source\repos\WpfApp1\obj\Debug\net8.0-windows\ModernMessageBox.g.cs
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\WpfApp1.exe
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\WpfApp1.deps.json
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\WpfApp1.runtimeconfig.json
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\WpfApp1.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\WpfApp1.pdb
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\ClosedXML.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\HarfBuzzSharp.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\Irony.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\LiveChartsCore.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\LiveChartsCore.SkiaSharpView.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\LiveChartsCore.SkiaSharpView.WPF.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\SkiaSharp.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\SkiaSharp.HarfBuzz.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\SkiaSharp.Views.Desktop.Common.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\SkiaSharp.Views.WPF.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\XLParser.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\osx\native\libHarfBuzzSharp.dylib
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\win-x64\native\libHarfBuzzSharp.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\win-x86\native\libHarfBuzzSharp.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.csproj.AssemblyReference.cache
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\AddQuestionWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\AdminDashboard.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\AdminDashboardWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\CreateExamWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\EditUserWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ExamListWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ExamResultWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ImportTeacherWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\Leaderboard.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\LoginWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\MainWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ManageExamsWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ModernMessageBox.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\QuestionBankWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\RegisterWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\Result.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ResultDetail.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ReviewHistoryWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\SelectLevelWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\StatisticsWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\StudentDetailWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\StudentListWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\TakeExamWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\TeacherDashboardWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\UserManagementWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\AddQuestionWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\AdminDashboard.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\AdminDashboardWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\CreateExamWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\EditUserWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ExamListWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ExamResultWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ImportTeacherWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\Leaderboard.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\LoginWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\MainWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ManageExamsWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ModernMessageBox.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\QuestionBankWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\RegisterWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\Result.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ResultDetail.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ReviewHistoryWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ReviewWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\SelectLevelWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\StatisticsWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\StudentDetailWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\StudentListWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\TakeExamWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\TeacherDashboardWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\UserManagementWindow.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\App.g.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ReviewWindow.baml
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.g.resources
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfoInputs.cache
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfo.cs
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.csproj.CoreCompileInputs.cache
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.csproj.Up2Date
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.dll
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\refint\WpfApp1.dll
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.pdb
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\ref\WpfApp1.dll
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\Views\ExamResultView.g.cs
+Z:\WpfApp1 (1)\bin\Debug\net8.0-windows\appsettings.json
+Z:\WpfApp1 (1)\obj\Debug\net8.0-windows\Views\ExamResultView.baml

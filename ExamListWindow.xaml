@@ -1,0 +1,106 @@
+<Window x:Class="QuizzApp.ExamListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Danh sách đề thi" Height="700" Width="1100"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#00BCD4" Padding="20">
+            <TextBlock Text="📝 DANH SÁCH ĐỀ THI" FontSize="24" FontWeight="Bold" 
+                       Foreground="White" HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Filters -->
+        <Border Grid.Row="1" Background="White" Padding="20" Margin="20,20,20,0">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="200"/>
+                    <ColumnDefinition Width="20"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="200"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Column="0" Text="Môn học:" VerticalAlignment="Center" 
+                           FontWeight="SemiBold" Margin="0,0,10,0"/>
+                <ComboBox Grid.Column="1" x:Name="cmbFilterSubject" Height="35"
+                          SelectionChanged="CmbFilter_Changed"/>
+
+                <TextBlock Grid.Column="3" Text="Lớp:" VerticalAlignment="Center" 
+                           FontWeight="SemiBold" Margin="0,0,10,0"/>
+                <ComboBox Grid.Column="4" x:Name="cmbFilterGrade" Height="35"
+                          SelectionChanged="CmbFilter_Changed"/>
+
+                <Button Grid.Column="6" x:Name="btnRefresh" Content="🔄 Làm mới" Width="120" Height="35"
+                        Background="#4CAF50" Foreground="White" FontWeight="SemiBold"
+                        BorderThickness="0" Cursor="Hand"
+                        Click="BtnRefresh_Click"/>
+            </Grid>
+        </Border>
+
+        <!-- Exam List -->
+        <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" Margin="20">
+            <ItemsControl x:Name="icExams">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Background="White" CornerRadius="10" Padding="20" Margin="0,0,0,15"
+                                BorderBrush="#E0E0E0" BorderThickness="1">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="{Binding ExamName}" FontSize="20" FontWeight="Bold" 
+                                               Foreground="#00BCD4" Margin="0,0,0,10"/>
+                                    
+                                    <StackPanel Orientation="Horizontal" Margin="0,0,0,5">
+                                        <TextBlock Text="📚 Môn: " Foreground="#666" FontWeight="SemiBold"/>
+                                        <TextBlock Text="{Binding Subject}" Foreground="#333"/>
+                                        <TextBlock Text=" | 📖 Chủ đề: " Foreground="#666" FontWeight="SemiBold" Margin="15,0,0,0"/>
+                                        <TextBlock Text="{Binding Topic}" Foreground="#333"/>
+                                        <TextBlock Text=" | 🎓 Lớp: " Foreground="#666" FontWeight="SemiBold" Margin="15,0,0,0"/>
+                                        <TextBlock Text="{Binding Grade}" Foreground="#333"/>
+                                    </StackPanel>
+
+                                    <StackPanel Orientation="Horizontal" Margin="0,0,0,5">
+                                        <TextBlock Text="⏱ Thời gian: " Foreground="#666" FontWeight="SemiBold"/>
+                                        <TextBlock Text="{Binding TimeLimit}" Foreground="#333"/>
+                                        <TextBlock Text=" phút" Foreground="#333"/>
+                                        <TextBlock Text=" | 📝 Số câu hỏi: " Foreground="#666" FontWeight="SemiBold" Margin="15,0,0,0"/>
+                                        <TextBlock Text="{Binding QuestionCount}" Foreground="#333"/>
+                                    </StackPanel>
+
+                                    <StackPanel Orientation="Horizontal">
+                                        <Border Background="{Binding ModeBadgeColor}" CornerRadius="3" Padding="8,3">
+                                            <TextBlock Text="{Binding ModeText}" Foreground="White" FontSize="12" FontWeight="SemiBold"/>
+                                        </Border>
+                                        <Border Background="{Binding StatusBadgeColor}" CornerRadius="3" Padding="8,3" Margin="10,0,0,0">
+                                            <TextBlock Text="{Binding StatusText}" Foreground="White" FontSize="12" FontWeight="SemiBold"/>
+                                        </Border>
+                                    </StackPanel>
+                                </StackPanel>
+
+                                <Button Grid.Column="1" Content="{Binding ButtonText}" Width="150" Height="45"
+                                        Background="{Binding ButtonColor}" Foreground="White" 
+                                        FontWeight="Bold" FontSize="14" BorderThickness="0" Cursor="Hand"
+                                        IsEnabled="{Binding CanTakeExam}"
+                                        Click="BtnTakeExam_Click" Tag="{Binding}"/>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+</Window>

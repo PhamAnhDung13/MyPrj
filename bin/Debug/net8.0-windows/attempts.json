@@ -1,0 +1,2645 @@
+[
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "Ph\u00E9p c\u1ED9ng, tr\u1EEB (kh\u00F4ng nh\u1EDB, c\u00F3 nh\u1EDB)",
+    "Level": "1",
+    "Timestamp": "2025-09-27T22:16:24.370523+07:00",
+    "Correct": 3,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "3 \u002B 2 = ?",
+        "SelectedAnswer": "5",
+        "CorrectAnswer": "5",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 4 = __",
+        "SelectedAnswer": "3",
+        "CorrectAnswer": "3",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 ph\u00E9p t\u00EDnh c\u00F3 k\u1EBFt qu\u1EA3 b\u1EB1ng 5:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 - 5 = 0. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ph\u00E9p t\u00EDnh n\u00E0o cho k\u1EBFt qu\u1EA3 10?",
+        "SelectedAnswer": "6\u002B4",
+        "CorrectAnswer": "6\u002B4",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Username": "anhdungnha",
+    "Subject": "toan",
+    "Topic": "\u0110o \u0111\u1ED9 d\u00E0i, \u0111o kh\u1ED1i l\u01B0\u1EE3ng \u0111\u01A1n gi\u1EA3n",
+    "Level": "1",
+    "Timestamp": "2025-09-27T22:18:17.1743001+07:00",
+    "Correct": 2,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "Th\u01B0\u1EDBc th\u01B0\u1EDDng d\u00F9ng \u0111\u1EC3 \u0111o g\u00EC?",
+        "SelectedAnswer": "\u0110\u1ED9 d\u00E0i",
+        "CorrectAnswer": "\u0110\u1ED9 d\u00E0i",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "C\u00E2n d\u00F9ng \u0111\u1EC3 \u0111o __",
+        "SelectedAnswer": "q\u01B0e",
+        "CorrectAnswer": "kh\u1ED1i l\u01B0\u1EE3ng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 v\u1EADt nh\u1EB9 h\u01A1n 1 kg:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "1 m = 100 cm. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110\u01A1n v\u1ECB \u0111o \u0111\u1ED9 d\u00E0i l\u00E0:",
+        "SelectedAnswer": "cm",
+        "CorrectAnswer": "cm",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "C\u00E1c s\u1ED1 trong ph\u1EA1m vi 10, 20, 100",
+    "Level": "2",
+    "Timestamp": "2025-09-27T22:26:02.8352242+07:00",
+    "Correct": 2,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o n\u1EB1m gi\u1EEFa 14 v\u00E0 16?",
+        "SelectedAnswer": "13",
+        "CorrectAnswer": "15",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1 c\u00F2n thi\u1EBFu: 12, 14, __, 18",
+        "SelectedAnswer": "16",
+        "CorrectAnswer": "16",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 c\u00E1c s\u1ED1 ch\u1EB5n: 11,12,13,14",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "10 l\u00E0 ch\u1EB5n. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 l\u1EDBn nh\u1EA5t trong: 18, 20, 19, T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn?",
+        "SelectedAnswer": "20",
+        "CorrectAnswer": "20",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "Gi\u1EA3i to\u00E1n c\u00F3 l\u1EDDi v\u0103n \u0111\u01A1n gi\u1EA3n",
+    "Level": "1",
+    "Timestamp": "2025-09-27T22:31:52.7248118+07:00",
+    "Correct": 2,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "Lan c\u00F3 3 qu\u1EA3 t\u00E1o, m\u1EB9 cho th\u00EAm 2 qu\u1EA3. Lan c\u00F3 t\u1EA5t c\u1EA3 bao nhi\u00EAu qu\u1EA3?",
+        "SelectedAnswer": "5",
+        "CorrectAnswer": "5",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: Nam c\u00F3 10 vi\u00EAn bi, cho b\u1EA1n 4 vi\u00EAn. Nam c\u00F2n __ vi\u00EAn bi.",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "6",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn ph\u00E9p t\u00EDnh \u0111\u00FAng v\u1EDBi b\u00E0i to\u00E1n: \u00273 \u002B 2 = ?\u0027",
+        "SelectedAnswer": "2\u002B3",
+        "CorrectAnswer": "2\u002B3",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Minh c\u00F3 7 c\u00E1i k\u1EB9o, cho Lan 2 c\u00E1i, c\u00F2n l\u1EA1i 5 c\u00E1i. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Trong c\u00E1c ph\u00E9p t\u00EDnh sau, ph\u00E9p n\u00E0o cho k\u1EBFt qu\u1EA3 6?",
+        "SelectedAnswer": "2\u002B4",
+        "CorrectAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "H\u00ECnh h\u1ECDc: h\u00ECnh vu\u00F4ng, h\u00ECnh tr\u00F2n, h\u00ECnh tam gi\u00E1c, h\u00ECnh ch\u1EEF nh\u1EADt",
+    "Level": "1",
+    "Timestamp": "2025-09-27T22:39:00.4182309+07:00",
+    "Correct": 1,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 4 c\u1EA1nh b\u1EB1ng nhau?",
+        "SelectedAnswer": "H\u00ECnh vu\u00F4ng",
+        "CorrectAnswer": "H\u00ECnh vu\u00F4ng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh c\u00F3 3 c\u1EA1nh l\u00E0 h\u00ECnh __",
+        "SelectedAnswer": "123",
+        "CorrectAnswer": "tam gi\u00E1c",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 h\u00ECnh c\u00F3 4 g\u00F3c vu\u00F4ng:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh tr\u00F2n c\u00F3 c\u1EA1nh. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 th\u1EC3 g\u1ECDi l\u00E0 t\u1EE9 gi\u00E1c?",
+        "SelectedAnswer": "H\u00ECnh vu\u00F4ng",
+        "CorrectAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "Ph\u00E9p c\u1ED9ng, tr\u1EEB (kh\u00F4ng nh\u1EDB, c\u00F3 nh\u1EDB)",
+    "Level": "1",
+    "Timestamp": "2025-09-27T22:54:03.7486672+07:00",
+    "Correct": 0,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "3 \u002B 2 = ?",
+        "SelectedAnswer": "",
+        "CorrectAnswer": "5",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 4 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 ph\u00E9p t\u00EDnh c\u00F3 k\u1EBFt qu\u1EA3 b\u1EB1ng 5:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 - 5 = 0. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ph\u00E9p t\u00EDnh n\u00E0o cho k\u1EBFt qu\u1EA3 10?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "C\u00E1c s\u1ED1 trong ph\u1EA1m vi 10, 20, 100",
+    "Level": "2",
+    "Timestamp": "2025-09-27T23:07:39.4718513+07:00",
+    "Correct": 0,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o n\u1EB1m gi\u1EEFa 14 v\u00E0 16?",
+        "SelectedAnswer": "17",
+        "CorrectAnswer": "15",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1 c\u00F2n thi\u1EBFu: 12, 14, __, 18",
+        "SelectedAnswer": "q\u01B0",
+        "CorrectAnswer": "16",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 c\u00E1c s\u1ED1 ch\u1EB5n: 11,12,13,14",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "10 l\u00E0 ch\u1EB5n. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 l\u1EDBn nh\u1EA5t trong: 18, 20, 19, T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn?",
+        "SelectedAnswer": "",
+        "CorrectAnswer": "20",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "C\u00E1c s\u1ED1 trong ph\u1EA1m vi 10, 20, 100",
+    "Level": "1",
+    "Timestamp": "2025-09-27T23:10:16.9907688+07:00",
+    "Correct": 0,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o l\u1EDBn h\u01A1n 7?",
+        "SelectedAnswer": "5",
+        "CorrectAnswer": "9",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1 c\u00F2n thi\u1EBFu: 2, 3, 4, __ , 6",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n trong d\u00E3y: 1,2,3,4,5,6,7,8,9,10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 10 nh\u1ECF h\u01A1n s\u1ED1 9. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Trong c\u00E1c s\u1ED1 sau, s\u1ED1 n\u00E0o l\u00E0 l\u1EDBn nh\u1EA5t?",
+        "SelectedAnswer": "",
+        "CorrectAnswer": "9",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "C\u00E1c s\u1ED1 trong ph\u1EA1m vi 10, 20, 100",
+    "Level": "1",
+    "Timestamp": "2025-09-27T23:14:37.5268104+07:00",
+    "Correct": 3,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o l\u1EDBn h\u01A1n 7?",
+        "SelectedAnswer": "9",
+        "CorrectAnswer": "9",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1 c\u00F2n thi\u1EBFu: 2, 3, 4, __ , 6",
+        "SelectedAnswer": "5",
+        "CorrectAnswer": "5",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n trong d\u00E3y: 1,2,3,4,5,6,7,8,9,10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 10 nh\u1ECF h\u01A1n s\u1ED1 9. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Trong c\u00E1c s\u1ED1 sau, s\u1ED1 n\u00E0o l\u00E0 l\u1EDBn nh\u1EA5t?",
+        "SelectedAnswer": "9",
+        "CorrectAnswer": "9",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "H\u00ECnh h\u1ECDc: h\u00ECnh vu\u00F4ng, h\u00ECnh tr\u00F2n, h\u00ECnh tam gi\u00E1c, h\u00ECnh ch\u1EEF nh\u1EADt",
+    "Level": "1",
+    "Timestamp": "2025-09-27T23:15:37.2479765+07:00",
+    "Correct": 3,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 4 c\u1EA1nh b\u1EB1ng nhau?",
+        "SelectedAnswer": "H\u00ECnh vu\u00F4ng",
+        "CorrectAnswer": "H\u00ECnh vu\u00F4ng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh c\u00F3 3 c\u1EA1nh l\u00E0 h\u00ECnh __",
+        "SelectedAnswer": "Tam Gi\u00E1c",
+        "CorrectAnswer": "tam gi\u00E1c",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 h\u00ECnh c\u00F3 4 g\u00F3c vu\u00F4ng:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh tr\u00F2n c\u00F3 c\u1EA1nh. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 th\u1EC3 g\u1ECDi l\u00E0 t\u1EE9 gi\u00E1c?",
+        "SelectedAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "CorrectAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "H\u00ECnh h\u1ECDc: h\u00ECnh vu\u00F4ng, h\u00ECnh tr\u00F2n, h\u00ECnh tam gi\u00E1c, h\u00ECnh ch\u1EEF nh\u1EADt",
+    "Level": "1",
+    "Timestamp": "2025-09-27T23:16:29.3362627+07:00",
+    "Correct": 2,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 4 c\u1EA1nh b\u1EB1ng nhau?",
+        "SelectedAnswer": "H\u00ECnh vu\u00F4ng",
+        "CorrectAnswer": "H\u00ECnh vu\u00F4ng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh c\u00F3 3 c\u1EA1nh l\u00E0 h\u00ECnh __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 h\u00ECnh c\u00F3 4 g\u00F3c vu\u00F4ng:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh tr\u00F2n c\u00F3 c\u1EA1nh. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 th\u1EC3 g\u1ECDi l\u00E0 t\u1EE9 gi\u00E1c?",
+        "SelectedAnswer": "H\u00ECnh ch\u1EEF nh\u1EADt",
+        "CorrectAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "\u0110o \u0111\u1ED9 d\u00E0i, \u0111o kh\u1ED1i l\u01B0\u1EE3ng \u0111\u01A1n gi\u1EA3n",
+    "Level": "1",
+    "Timestamp": "2025-09-27T23:20:56.599445+07:00",
+    "Correct": 4,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "Th\u01B0\u1EDBc th\u01B0\u1EDDng d\u00F9ng \u0111\u1EC3 \u0111o g\u00EC?",
+        "SelectedAnswer": "\u0110\u1ED9 d\u00E0i",
+        "CorrectAnswer": "\u0110\u1ED9 d\u00E0i",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "C\u00E2n d\u00F9ng \u0111\u1EC3 \u0111o __",
+        "SelectedAnswer": "Kh\u1ED1i L\u01B0\u1EE3ng",
+        "CorrectAnswer": "kh\u1ED1i l\u01B0\u1EE3ng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 v\u1EADt nh\u1EB9 h\u01A1n 1 kg:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "1 m = 100 cm. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110\u01A1n v\u1ECB \u0111o \u0111\u1ED9 d\u00E0i l\u00E0:",
+        "SelectedAnswer": "cm",
+        "CorrectAnswer": "cm",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "H\u00ECnh h\u1ECDc: h\u00ECnh vu\u00F4ng, h\u00ECnh tr\u00F2n, h\u00ECnh tam gi\u00E1c, h\u00ECnh ch\u1EEF nh\u1EADt",
+    "Level": "1",
+    "Timestamp": "2025-09-27T23:21:45.072182+07:00",
+    "Correct": 4,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 4 c\u1EA1nh b\u1EB1ng nhau?",
+        "SelectedAnswer": "H\u00ECnh vu\u00F4ng",
+        "CorrectAnswer": "H\u00ECnh vu\u00F4ng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh c\u00F3 3 c\u1EA1nh l\u00E0 h\u00ECnh __",
+        "SelectedAnswer": "tam gi\u00E1c",
+        "CorrectAnswer": "tam gi\u00E1c",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 h\u00ECnh c\u00F3 4 g\u00F3c vu\u00F4ng:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh tr\u00F2n c\u00F3 c\u1EA1nh. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 th\u1EC3 g\u1ECDi l\u00E0 t\u1EE9 gi\u00E1c?",
+        "SelectedAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "CorrectAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "H\u00ECnh h\u1ECDc: h\u00ECnh vu\u00F4ng, h\u00ECnh tr\u00F2n, h\u00ECnh tam gi\u00E1c, h\u00ECnh ch\u1EEF nh\u1EADt",
+    "Level": "1",
+    "Timestamp": "2025-09-27T23:22:16.7847377+07:00",
+    "Correct": 1,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 4 c\u1EA1nh b\u1EB1ng nhau?",
+        "SelectedAnswer": "H\u00ECnh vu\u00F4ng",
+        "CorrectAnswer": "H\u00ECnh vu\u00F4ng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh c\u00F3 3 c\u1EA1nh l\u00E0 h\u00ECnh __",
+        "SelectedAnswer": "vu\u00F4ng",
+        "CorrectAnswer": "tam gi\u00E1c",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 h\u00ECnh c\u00F3 4 g\u00F3c vu\u00F4ng:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh tr\u00F2n c\u00F3 c\u1EA1nh. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 th\u1EC3 g\u1ECDi l\u00E0 t\u1EE9 gi\u00E1c?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "H\u00ECnh h\u1ECDc: h\u00ECnh vu\u00F4ng, h\u00ECnh tr\u00F2n, h\u00ECnh tam gi\u00E1c, h\u00ECnh ch\u1EEF nh\u1EADt",
+    "Level": "1",
+    "Timestamp": "2025-09-28T20:25:49.7981043+07:00",
+    "Correct": 3,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 4 c\u1EA1nh b\u1EB1ng nhau?",
+        "SelectedAnswer": "H\u00ECnh vu\u00F4ng",
+        "CorrectAnswer": "H\u00ECnh vu\u00F4ng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh c\u00F3 3 c\u1EA1nh l\u00E0 h\u00ECnh __",
+        "SelectedAnswer": "Tam gi\u00E1c",
+        "CorrectAnswer": "tam gi\u00E1c",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 h\u00ECnh c\u00F3 4 g\u00F3c vu\u00F4ng:",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "H\u00ECnh tr\u00F2n c\u00F3 c\u1EA1nh. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "H\u00ECnh n\u00E0o c\u00F3 th\u1EC3 g\u1ECDi l\u00E0 t\u1EE9 gi\u00E1c?",
+        "SelectedAnswer": "H\u00ECnh ch\u1EEF nh\u1EADt",
+        "CorrectAnswer": "T\u1EA5t c\u1EA3 c\u00E1c \u0111\u00E1p \u00E1n tr\u00EAn",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "C\u00E1c s\u1ED1 trong ph\u1EA1m vi 10, 20, 100",
+    "Level": "1",
+    "Timestamp": "2025-09-28T21:49:50.4212554+07:00",
+    "Correct": 0,
+    "Total": 7,
+    "Results": [
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o l\u1EDBn h\u01A1n 7?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1 c\u00F2n thi\u1EBFu: 2, 3, 4, __ , 6",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n trong d\u00E3y: 1,2,3,4,5,6,7,8,9,10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 10 nh\u1ECF h\u01A1n s\u1ED1 9. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Trong c\u00E1c s\u1ED1 sau, s\u1ED1 n\u00E0o l\u00E0 l\u1EDBn nh\u1EA5t?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "xin ch\u00E0o l\u00E0 g\u00EC",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "xin ch\u00E0o l\u00E0 g\u00EC",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "C\u00E1c s\u1ED1 trong ph\u1EA1m vi 10, 20, 100",
+    "Level": "1",
+    "Timestamp": "2025-09-28T22:43:50.6801117+07:00",
+    "Correct": 3,
+    "Total": 6,
+    "Results": [
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o l\u1EDBn h\u01A1n 7?",
+        "SelectedAnswer": "9",
+        "CorrectAnswer": "9",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1 c\u00F2n thi\u1EBFu: 2, 3, 4, __ , 6",
+        "SelectedAnswer": "5",
+        "CorrectAnswer": "5",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n trong d\u00E3y: 1,2,3,4,5,6,7,8,9,10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 10 nh\u1ECF h\u01A1n s\u1ED1 9. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Trong c\u00E1c s\u1ED1 sau, s\u1ED1 n\u00E0o l\u00E0 l\u1EDBn nh\u1EA5t?",
+        "SelectedAnswer": "9",
+        "CorrectAnswer": "9",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "xin ch\u00E0o l\u00E0 g\u00EC",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "C\u00E1c s\u1ED1 trong ph\u1EA1m vi 10, 20, 100",
+    "Level": "1",
+    "Timestamp": "2025-09-28T22:44:22.7759349+07:00",
+    "Correct": 0,
+    "Total": 7,
+    "Results": [
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o l\u1EDBn h\u01A1n 7?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1 c\u00F2n thi\u1EBFu: 2, 3, 4, __ , 6",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n trong d\u00E3y: 1,2,3,4,5,6,7,8,9,10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 10 nh\u1ECF h\u01A1n s\u1ED1 9. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Trong c\u00E1c s\u1ED1 sau, s\u1ED1 n\u00E0o l\u00E0 l\u1EDBn nh\u1EA5t?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "xin ch\u00E0o l\u00E0 g\u00EC",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "xin ch\u00E0o l\u00E0 g\u00EC",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "L\u00E0m quen v\u1EDBi s\u1ED1 t\u1EF1 nhi\u00EAn",
+    "Level": "3",
+    "Timestamp": "2025-09-28T23:13:47.0327367+07:00",
+    "Correct": 2,
+    "Total": 5,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 12 = ?",
+        "SelectedAnswer": "18",
+        "CorrectAnswer": "18",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 7 = __",
+        "SelectedAnswer": "4",
+        "CorrectAnswer": "4",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n trong c\u00E1c s\u1ED1 sau: 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 12 \u003C 17. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "S\u1ED1 n\u00E0o l\u1EDBn h\u01A1n?",
+        "SelectedAnswer": "9",
+        "CorrectAnswer": "9",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 1000",
+    "Level": "2",
+    "Timestamp": "2025-09-29T01:50:39.9841635+07:00",
+    "Correct": 11,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 9 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 8 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 7 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 6 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 10 \u002B 5 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 6 = __",
+        "SelectedAnswer": "3",
+        "CorrectAnswer": "3",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 7 = __",
+        "SelectedAnswer": "3",
+        "CorrectAnswer": "3",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 8 = __",
+        "SelectedAnswer": "3",
+        "CorrectAnswer": "3",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 12 - 9 = __",
+        "SelectedAnswer": "3",
+        "CorrectAnswer": "3",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 13 - 10 = __",
+        "SelectedAnswer": "3",
+        "CorrectAnswer": "3",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-09-29T01:58:12.131534+07:00",
+    "Correct": 0,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-09-29T02:00:21.2690633+07:00",
+    "Correct": 0,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-09-29T02:04:18.2567596+07:00",
+    "Correct": 0,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-09-29T02:07:51.7421168+07:00",
+    "Correct": 0,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-09-29T02:11:33.4630351+07:00",
+    "Correct": 10,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "B\u1EA3ng c\u1EEDu ch\u01B0\u01A1ng",
+    "Level": "2",
+    "Timestamp": "2025-09-29T02:17:31.0758621+07:00",
+    "Correct": 10,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 2 \u00D7 3 = ?",
+        "SelectedAnswer": "6",
+        "CorrectAnswer": "6",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 3 \u00D7 4 = ?",
+        "SelectedAnswer": "12",
+        "CorrectAnswer": "12",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 4 \u00D7 5 = ?",
+        "SelectedAnswer": "20",
+        "CorrectAnswer": "20",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 5 \u00D7 3 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u00D7 4 = ?",
+        "SelectedAnswer": "24",
+        "CorrectAnswer": "24",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 12 \u00F7 3 = __",
+        "SelectedAnswer": "4",
+        "CorrectAnswer": "4",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 16 \u00F7 4 = __",
+        "SelectedAnswer": "4",
+        "CorrectAnswer": "4",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 20 \u00F7 3 = __",
+        "SelectedAnswer": "6",
+        "CorrectAnswer": "6",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 24 \u00F7 4 = __",
+        "SelectedAnswer": "6",
+        "CorrectAnswer": "6",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 28 \u00F7 3 = __",
+        "SelectedAnswer": "9",
+        "CorrectAnswer": "9",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lua dey",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-09-29T07:11:36.4524726+07:00",
+    "Correct": 2,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "bodung",
+    "Subject": "toan",
+    "Topic": "So s\u00E1nh s\u1ED1",
+    "Level": "1",
+    "Timestamp": "2025-09-29T18:29:32.038107+07:00",
+    "Correct": 1,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 5 \u00D7 3 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 21 \u00F7 3 = __",
+        "SelectedAnswer": "123",
+        "CorrectAnswer": "7",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 12 \u00F7 4 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 18 \u00F7 4 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 3 \u00D7 4 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 2 \u00D7 3 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 15 \u00F7 3 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u00D7 4 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 4 \u00D7 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 \u00F7 3 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "em1",
+    "Subject": "toan",
+    "Topic": "So s\u00E1nh s\u1ED1",
+    "Level": "1",
+    "Timestamp": "2025-10-06T13:30:21.7610432+07:00",
+    "Correct": 1,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 \u00F7 3 = __",
+        "SelectedAnswer": "9",
+        "CorrectAnswer": "3",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 5 \u00D7 3 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "15",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 12 \u00F7 4 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 2 \u00D7 3 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u00D7 4 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 21 \u00F7 3 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 3 \u00D7 4 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 4 \u00D7 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 18 \u00F7 4 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 15 \u00F7 3 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "lon",
+    "Subject": "toan",
+    "Topic": "M\u1EC7nh \u0111\u1EC1 \u2013 T\u1EADp h\u1EE3p",
+    "Level": "10",
+    "Timestamp": "2025-10-24T14:31:48.6336195+07:00",
+    "Correct": 0,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 31 \u002B 32 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "24 \u002B 29 \u003E 52. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "23 \u002B 30 \u003C 52. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 25 - 14 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 32 \u002B 31 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 20, 21, 22, 23, 24",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "20 \u002B 33 \u003E 52. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 29 - 18 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 19, 20, 21, 22, 23",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 21, 22, 23, 24, 25",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 33 \u002B 30 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 26 - 15 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 30 \u002B 33 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 34 \u002B 29 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 22, 23, 24, 25, 26",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "21 \u002B 32 \u003C 52. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 23, 24, 25, 26, 27",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 28 - 17 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 27 - 16 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "22 \u002B 31 \u003E 52. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "taoday",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-10-25T08:27:42.9546156+07:00",
+    "Correct": 5,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "15",
+        "CorrectAnswer": "14",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "taoday",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-10-25T08:33:28.5997335+07:00",
+    "Correct": 4,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Sai",
+        "CorrectAnswer": "Sai",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Username": "taoday",
+    "Subject": "toan",
+    "Topic": "S\u1ED1 \u0111\u1EBFn 100",
+    "Level": "1",
+    "Timestamp": "2025-10-25T08:37:31.5259368+07:00",
+    "Correct": 4,
+    "Total": 20,
+    "Results": [
+      {
+        "QuestionText": "T\u00EDnh: 9 \u002B 5 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 9 - 7 = __",
+        "SelectedAnswer": "2",
+        "CorrectAnswer": "2",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "T\u00EDnh: 7 \u002B 7 = ?",
+        "SelectedAnswer": "14",
+        "CorrectAnswer": "14",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 11 - 9 = __",
+        "SelectedAnswer": "12",
+        "CorrectAnswer": "2",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "4 \u002B 9 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "\u0110\u00FAng",
+        "CorrectAnswer": "\u0110\u00FAng",
+        "IsCorrect": true
+      },
+      {
+        "QuestionText": "8 \u002B 5 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 8 \u002B 6 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 5, 6, 7, 8, 9",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 8 - 6 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 4, 5, 6, 7, 8",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 7 - 5 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "7 \u002B 6 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 6, 7, 8, 9, 10",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "5 \u002B 8 \u003E 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 7, 8, 9, 10, 11",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 6 \u002B 8 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "6 \u002B 7 \u003C 12. \u0110\u00FAng hay sai?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "\u0110i\u1EC1n s\u1ED1: 10 - 8 = __",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "Ch\u1ECDn t\u1EA5t c\u1EA3 s\u1ED1 ch\u1EB5n: 3, 4, 5, 6, 7",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      },
+      {
+        "QuestionText": "T\u00EDnh: 5 \u002B 9 = ?",
+        "SelectedAnswer": "Ch\u01B0a tr\u1EA3 l\u1EDDi",
+        "CorrectAnswer": "",
+        "IsCorrect": false
+      }
+    ]
+  }
+]

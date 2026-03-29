@@ -1,0 +1,593 @@
+<Window x:Class="QuizzApp.SelectLevelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Học Tập Cùng QuizApp - Duolingo Style"
+        Height="1170" Width="900"
+        WindowStartupLocation="CenterScreen"
+       
+        FontFamily="Nunito, Segoe UI"
+        MinWidth="800" MinHeight="600"
+        WindowState="Maximized">
+
+    <Window.Resources>
+        <!-- Duolingo-style gradient background -->
+        <LinearGradientBrush x:Key="DuolingoGradient" StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="#58CC02" Offset="0"/>
+            <GradientStop Color="#89E219" Offset="1"/>
+        </LinearGradientBrush>
+
+        <!-- Card style -->
+        <Style x:Key="DuolingoCard" TargetType="Border">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="CornerRadius" Value="16"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect Color="#000000" Opacity="0.1" ShadowDepth="4" BlurRadius="16"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Duolingo-style button -->
+        <Style x:Key="DuolingoButton" TargetType="Button">
+            <Setter Property="Height" Value="56"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Margin" Value="8"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="border" Background="{TemplateBinding Background}" 
+                                CornerRadius="16" SnapsToDevicePixels="True">
+                            <Border.Effect>
+                                <DropShadowEffect Color="#000000" Opacity="0.2" ShadowDepth="2" BlurRadius="8"/>
+                            </Border.Effect>
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="border" 
+                                                           Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)"
+                                                           To="1.05" Duration="0:0:0.1"/>
+                                            <DoubleAnimation Storyboard.TargetName="border" 
+                                                           Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)"
+                                                           To="1.05" Duration="0:0:0.1"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="border" 
+                                                           Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)"
+                                                           To="1.0" Duration="0:0:0.1"/>
+                                            <DoubleAnimation Storyboard.TargetName="border" 
+                                                           Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)"
+                                                           To="1.0" Duration="0:0:0.1"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="border" Property="RenderTransform">
+                                    <Setter.Value>
+                                        <ScaleTransform ScaleX="0.95" ScaleY="0.95"/>
+                                    </Setter.Value>
+                                </Setter>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="RenderTransform">
+                <Setter.Value>
+                    <ScaleTransform ScaleX="1" ScaleY="1"/>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
+        </Style>
+
+        <!-- Duolingo ComboBox Style -->
+        <Style x:Key="DuolingoComboBox" TargetType="ComboBox">
+            <Setter Property="Height" Value="48"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#E5E5E5"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="Padding" Value="16,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBox">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="12">
+                            <Grid>
+                                <ToggleButton x:Name="ToggleButton" 
+                                            Background="Transparent" 
+                                            BorderThickness="0"
+                                            IsChecked="{Binding Path=IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
+                                            ClickMode="Press"/>
+                                <ContentPresenter x:Name="ContentSite" 
+                                                IsHitTestVisible="False" 
+                                                Content="{TemplateBinding SelectionBoxItem}"
+                                                ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"
+                                                ContentTemplateSelector="{TemplateBinding ItemTemplateSelector}"
+                                                Margin="{TemplateBinding Padding}"
+                                                VerticalAlignment="Center"
+                                                HorizontalAlignment="Left"/>
+                                <Popup x:Name="Popup" 
+                                     Placement="Bottom" 
+                                     IsOpen="{TemplateBinding IsDropDownOpen}"
+                                     AllowsTransparency="True" 
+                                     Focusable="False" 
+                                     PopupAnimation="Slide">
+                                    <Grid MaxHeight="200" MinWidth="{TemplateBinding ActualWidth}">
+                                        <Border Background="White" 
+                                              BorderBrush="#E5E5E5" 
+                                              BorderThickness="2" 
+                                              CornerRadius="12">
+                                            <ScrollViewer>
+                                                <StackPanel IsItemsHost="True"/>
+                                            </ScrollViewer>
+                                        </Border>
+                                    </Grid>
+                                </Popup>
+                            </Grid>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Add this missing resource definition -->
+        <SolidColorBrush x:Key="CardDark" Color="#23272F"/>
+    </Window.Resources>
+
+    <Grid Background="#1b2437">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header with Duolingo-style -->
+        <StackPanel Grid.Row="0" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+            <!-- Duolingo Owl Icon -->
+            <Ellipse Width="60" Height="60" Fill="White" Margin="0,0,16,0">
+                <Ellipse.Effect>
+                    <DropShadowEffect Color="#000000" Opacity="0.2" ShadowDepth="2" BlurRadius="8"/>
+                </Ellipse.Effect>
+            </Ellipse>
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="QuizApp" 
+                          FontSize="36" 
+                          FontWeight="Bold" 
+                          Foreground="White"
+                          />
+                <TextBlock Text="Học tập thông minh, tiến bộ mỗi ngày" 
+                          FontSize="16" 
+                          Foreground="White" 
+                          Opacity="0.9"/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Left Sidebar with Action Buttons -->
+        <Border Grid.Row="1" Grid.Column="0" 
+                Background="#233046" 
+                CornerRadius="0,20,20,0" 
+                Margin="0,20,0,20" 
+                Padding="15">
+            <Border.Effect>
+                <DropShadowEffect Color="#000000" Opacity="0.1" ShadowDepth="4" BlurRadius="16"/>
+            </Border.Effect>
+            <Border.Triggers>
+                <EventTrigger RoutedEvent="Border.Loaded">
+                    <BeginStoryboard>
+                        <Storyboard BeginTime="0:0:0.8">
+                            <DoubleAnimation Storyboard.TargetProperty="Opacity" 
+                                           From="0" To="1" Duration="0:0:0.6"/>
+                            <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.X)" 
+                                           From="-50" To="0" Duration="0:0:0.6"/>
+                        </Storyboard>
+                    </BeginStoryboard>
+                </EventTrigger>
+            </Border.Triggers>
+            <Border.RenderTransform>
+                <TranslateTransform/>
+            </Border.RenderTransform>
+            
+            <StackPanel>
+                <!-- Title -->
+                <TextBlock 
+                          FontSize="18" 
+                          FontWeight="Bold" 
+                          Foreground="#2D3748" 
+                          HorizontalAlignment="Center" 
+                          Margin="0,0,0,20"/>
+                
+                <!-- Question Bank Button -->
+                <Button x:Name="QuestionBankButton"
+                        Content="📝 Ngân Hàng Đề"
+                        Background="#FF9600"
+                        Style="{StaticResource DuolingoButton}"
+                        Click="QuestionBankButton_Click"
+                        Visibility="Collapsed"
+                        Margin="0,5"
+                        Height="50"/>
+                
+                <!-- Login Button (shown when not logged in) -->
+                <Button x:Name="LoginButton"
+                        Content="🔑 Đăng Nhập" 
+                        Background="#1CB0F6"
+                        Style="{StaticResource DuolingoButton}"
+                        Click="LoginButton_Click"
+                        Margin="0,5"
+                        Height="50">
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#1A9BD1" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="Button.MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#1CB0F6" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+                
+                <!-- Logout Button (shown when logged in) -->
+                <Button x:Name="LogoutButton"
+                        Content="🚪 Đăng Xuất" 
+                        Background="#FF4B4B"
+                        Style="{StaticResource DuolingoButton}"
+                        Click="LogoutButton_Click"
+                        Visibility="Collapsed"
+                        Margin="0,5"
+                        Height="50">
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#E53E3E" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="Button.MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#FF4B4B" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+                
+                <!-- Start Learning Button -->
+                <Button Content="🚀 Bắt Đầu Học" 
+                        Background="#58CC02"
+                        Style="{StaticResource DuolingoButton}"
+                        Click="StartButton_Click"
+                        Margin="0,5"
+                        Height="57">
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#4CAF50" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="Button.MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#58CC02" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+                
+                <!-- Leaderboard Button -->
+                <Button Content="🏆 Bảng Xếp Hạng" 
+                        Background="#FF9600"
+                        Style="{StaticResource DuolingoButton}"
+                        Click="LeaderboardButton_Click"
+                        Margin="0,5"
+                        Height="50">
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#FF8C00" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="Button.MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#FF9600" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+                
+                <!-- Review Button -->
+                <Button Content="🔍 Xem Lại Bài" 
+                        Background="#CE82FF"
+                        Style="{StaticResource DuolingoButton}"
+                        Click="ReviewButton_Click"
+                        Margin="0,5"
+                        Height="50">
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#B968FF" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="Button.MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)"
+                                                  To="#CE82FF" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+            </StackPanel>
+        </Border>
+        
+        <!-- Main Content Card -->
+        <ScrollViewer Grid.Row="1" Grid.Column="1"
+                     VerticalScrollBarVisibility="Auto" 
+                     HorizontalScrollBarVisibility="Disabled"
+                     Margin="20">
+            <Border Style="{StaticResource DuolingoCard}"
+                    HorizontalAlignment="Center" 
+                    Padding="40" 
+                    Width="500" 
+                    Margin="0,20,0,40">
+                <StackPanel HorizontalAlignment="Center" Width="420">
+
+                <!-- User Status Section -->
+                <StackPanel HorizontalAlignment="Center" Margin="0,0,0,32">
+                    <!-- Welcome Message (shown when logged in) -->
+                    <StackPanel x:Name="WelcomePanel" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,16" Visibility="Collapsed">
+                        <Border Background="#58CC02" CornerRadius="20" Padding="16,8">
+                            <Border.Effect>
+                                <DropShadowEffect Color="#000000" Opacity="0.2" ShadowDepth="2" BlurRadius="8"/>
+                            </Border.Effect>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="👋" FontSize="20" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                                <TextBlock x:Name="WelcomeText" 
+                                          Text="Xin chào, [Tên người dùng]!" 
+                                          FontSize="18" 
+                                          FontWeight="Bold" 
+                                          Foreground="White" 
+                                          VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <!-- Removed auth buttons - moved to bottom bar -->
+                </StackPanel>
+
+                <!-- Class Selection with Animation -->
+                <Border Background="#F8F9FA" CornerRadius="16" Padding="24" Margin="0,0,0,20">
+                    <Border.Effect>
+                        <DropShadowEffect Color="#000000" Opacity="0.05" ShadowDepth="2" BlurRadius="8"/>
+                    </Border.Effect>
+                    <Border.Triggers>
+                        <EventTrigger RoutedEvent="Border.Loaded">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetProperty="Opacity" 
+                                                   From="0" To="1" Duration="0:0:0.5"/>
+                                    <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" 
+                                                   From="20" To="0" Duration="0:0:0.5"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Border.Triggers>
+                    <Border.RenderTransform>
+                        <TranslateTransform/>
+                    </Border.RenderTransform>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,16">
+                            <Ellipse Width="32" Height="32" Fill="#58CC02" Margin="0,0,12,0">
+                                <Ellipse.Effect>
+                                    <DropShadowEffect Color="#58CC02" Opacity="0.3" ShadowDepth="0" BlurRadius="8"/>
+                                </Ellipse.Effect>
+                            </Ellipse>
+                            <TextBlock Text="Chọn Lớp Học" 
+                                       FontSize="20" 
+                                       FontWeight="Bold" 
+                                       Foreground="#2D3748" 
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <ComboBox x:Name="ClassComboBox"
+                                  Width="350"
+                                  Style="{StaticResource DuolingoComboBox}"
+                                  SelectionChanged="ClassComboBox_SelectionChanged">
+                            <ComboBoxItem Content="Lớp 1" Tag="1"/>
+                            <ComboBoxItem Content="Lớp 2" Tag="2"/>
+                            <ComboBoxItem Content="Lớp 3" Tag="3"/>
+                            <ComboBoxItem Content="Lớp 4" Tag="4"/>
+                            <ComboBoxItem Content="Lớp 5" Tag="5"/>
+                            <ComboBoxItem Content="Lớp 6" Tag="6"/>
+                            <ComboBoxItem Content="Lớp 7" Tag="7"/>
+                            <ComboBoxItem Content="Lớp 8" Tag="8"/>
+                            <ComboBoxItem Content="Lớp 9" Tag="9"/>
+                            <ComboBoxItem Content="Lớp 10" Tag="10"/>
+                            <ComboBoxItem Content="Lớp 11" Tag="11"/>
+                            <ComboBoxItem Content="Lớp 12" Tag="12"/>
+                        </ComboBox>
+                    </StackPanel>
+                </Border>
+
+                <!-- Subject Selection with Animation -->
+                <Border Background="#F0F8FF" CornerRadius="16" Padding="24" Margin="0,0,0,20">
+                    <Border.Effect>
+                        <DropShadowEffect Color="#1CB0F6" Opacity="0.1" ShadowDepth="2" BlurRadius="8"/>
+                    </Border.Effect>
+                    <Border.Triggers>
+                        <EventTrigger RoutedEvent="Border.Loaded">
+                            <BeginStoryboard>
+                                <Storyboard BeginTime="0:0:0.2">
+                                    <DoubleAnimation Storyboard.TargetProperty="Opacity" 
+                                                   From="0" To="1" Duration="0:0:0.5"/>
+                                    <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" 
+                                                   From="20" To="0" Duration="0:0:0.5"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Border.Triggers>
+                    <Border.RenderTransform>
+                        <TranslateTransform/>
+                    </Border.RenderTransform>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,16">
+                            <Ellipse Width="32" Height="32" Fill="#1CB0F6" Margin="0,0,12,0">
+                                <Ellipse.Effect>
+                                    <DropShadowEffect Color="#1CB0F6" Opacity="0.3" ShadowDepth="0" BlurRadius="8"/>
+                                </Ellipse.Effect>
+                            </Ellipse>
+                            <TextBlock Text="Chọn Môn Học" 
+                                       FontSize="20" 
+                                       FontWeight="Bold" 
+                                       Foreground="#2D3748" 
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <ComboBox x:Name="SubjectComboBox"
+                                  Width="350"
+                                  Style="{StaticResource DuolingoComboBox}"
+                                  SelectionChanged="SubjectComboBox_SelectionChanged">
+                            <ComboBoxItem Content="🔢 Toán" Tag="Math"/>
+                            <ComboBoxItem Content="🇬🇧 Tiếng Anh" Tag="English"/>
+                            <ComboBoxItem Content="⚙️ Vật lý" Tag="Physics"/>
+                            <ComboBoxItem Content="🧪 Hóa học" Tag="Chemistry"/>
+                            <ComboBoxItem Content="🏰 Lịch sử" Tag="History"/>
+                            <ComboBoxItem Content="🌍 Địa lý" Tag="Geography"/>
+                        </ComboBox>
+                    </StackPanel>
+                </Border>
+
+                <!-- Topic Selection with Animation -->
+                <Border Background="#FFF5F5" CornerRadius="16" Padding="24" Margin="0,0,0,20">
+                    <Border.Effect>
+                        <DropShadowEffect Color="#FF9600" Opacity="0.1" ShadowDepth="2" BlurRadius="8"/>
+                    </Border.Effect>
+                    <Border.Triggers>
+                        <EventTrigger RoutedEvent="Border.Loaded">
+                            <BeginStoryboard>
+                                <Storyboard BeginTime="0:0:0.4">
+                                    <DoubleAnimation Storyboard.TargetProperty="Opacity" 
+                                                   From="0" To="1" Duration="0:0:0.5"/>
+                                    <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" 
+                                                   From="20" To="0" Duration="0:0:0.5"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Border.Triggers>
+                    <Border.RenderTransform>
+                        <TranslateTransform/>
+                    </Border.RenderTransform>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,16">
+                            <Ellipse Width="32" Height="32" Fill="#FF9600" Margin="0,0,12,0">
+                                <Ellipse.Effect>
+                                    <DropShadowEffect Color="#FF9600" Opacity="0.3" ShadowDepth="0" BlurRadius="8"/>
+                                </Ellipse.Effect>
+                            </Ellipse>
+                            <TextBlock Text="Chọn Chủ Đề" 
+                                       FontSize="20" 
+                                       FontWeight="Bold" 
+                                       Foreground="#2D3748" 
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <ComboBox x:Name="TopicComboBox"
+                                  Width="350"
+                                  Style="{StaticResource DuolingoComboBox}"
+                                  SelectionChanged="TopicComboBox_SelectionChanged"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Duration Selection with Animation (Teachers only) -->
+                <Border x:Name="DurationPanel" Background="#F5F0FF" CornerRadius="16" Padding="24" Margin="0,0,0,32">
+                    <Border.Effect>
+                        <DropShadowEffect Color="#CE82FF" Opacity="0.1" ShadowDepth="2" BlurRadius="8"/>
+                    </Border.Effect>
+                    <Border.Triggers>
+                        <EventTrigger RoutedEvent="Border.Loaded">
+                            <BeginStoryboard>
+                                <Storyboard BeginTime="0:0:0.6">
+                                    <DoubleAnimation Storyboard.TargetProperty="Opacity" 
+                                                   From="0" To="1" Duration="0:0:0.5"/>
+                                    <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" 
+                                                   From="20" To="0" Duration="0:0:0.5"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Border.Triggers>
+                    <Border.RenderTransform>
+                        <TranslateTransform/>
+                    </Border.RenderTransform>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,16">
+                            <Ellipse Width="32" Height="32" Fill="#CE82FF" Margin="0,0,12,0">
+                                <Ellipse.Effect>
+                                    <DropShadowEffect Color="#CE82FF" Opacity="0.3" ShadowDepth="0" BlurRadius="8"/>
+                                </Ellipse.Effect>
+                            </Ellipse>
+                            <TextBlock Text="Thời Gian Làm Bài" 
+                                       FontSize="20" 
+                                       FontWeight="Bold" 
+                                       Foreground="#2D3748" 
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <ComboBox x:Name="DurationComboBox"
+                                  Width="350"
+                                  Style="{StaticResource DuolingoComboBox}"
+                                  SelectionChanged="DurationComboBox_SelectionChanged">
+                            <ComboBoxItem Content="⚡ 10 phút - Nhanh" Tag="600"/>
+                            <ComboBoxItem Content="💪 15 phút - Vừa" Tag="900"/>
+                            <ComboBoxItem Content="🎯 20 phút - Tiêu chuẩn" Tag="1200"/>
+                            <ComboBoxItem Content="🔥 30 phút - Thách thức" Tag="1800"/>
+                        </ComboBox>
+                    </StackPanel>
+                </Border>
+                </StackPanel>
+            </Border>
+        </ScrollViewer>
+
+        <!-- Removed old action buttons bar - now using left sidebar -->
+    </Grid>
+</Window>

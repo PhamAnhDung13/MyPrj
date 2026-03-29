@@ -1,0 +1,95 @@
+[
+  {
+    "Username": "admin",
+    "Password": "admin123",
+    "Role": "Admin",
+    "FullName": "Administrator",
+    "TeacherCode": "",
+    "AllowedSubjects": [],
+    "GradeRange": "",
+    "StudentCode": "",
+    "Grade": ""
+  },
+  {
+    "Username": "teacher1",
+    "Password": "123456",
+    "Role": "Teacher",
+    "FullName": "Gi\u00E1o vi\u00EAn m\u1EABu",
+    "TeacherCode": "GV001",
+    "AllowedSubjects": [
+      "toan",
+      "ly",
+      "hoa"
+    ],
+    "GradeRange": "6-9",
+    "StudentCode": "",
+    "Grade": ""
+  },
+  {
+    "Username": "student1",
+    "Password": "123456",
+    "Role": "Student",
+    "FullName": "H\u1ECDc sinh m\u1EABu",
+    "TeacherCode": "",
+    "AllowedSubjects": [],
+    "GradeRange": "",
+    "StudentCode": "HS001",
+    "Grade": "6"
+  },
+  {
+    "Username": "vana",
+    "Password": "12345",
+    "Role": "Teacher",
+    "FullName": "Nguyen Van A",
+    "TeacherCode": "T001",
+    "AllowedSubjects": [
+      "toan",
+      "ly"
+    ],
+    "GradeRange": "1-3",
+    "StudentCode": "",
+    "Grade": ""
+  },
+  {
+    "Username": "thib",
+    "Password": "12345",
+    "Role": "Teacher",
+    "FullName": "Tran Thi B",
+    "TeacherCode": "T002",
+    "AllowedSubjects": [
+      "hoa",
+      "sinh"
+    ],
+    "GradeRange": "4-5",
+    "StudentCode": "",
+    "Grade": ""
+  },
+  {
+    "Username": "vanc",
+    "Password": "12345",
+    "Role": "Teacher",
+    "FullName": "Le Van C",
+    "TeacherCode": "T003",
+    "AllowedSubjects": [
+      "van",
+      "su",
+      "dia"
+    ],
+    "GradeRange": "6-9",
+    "StudentCode": "",
+    "Grade": ""
+  },
+  {
+    "Username": "thid",
+    "Password": "12345",
+    "Role": "Teacher",
+    "FullName": "Pham Thi D",
+    "TeacherCode": "T004",
+    "AllowedSubjects": [
+      "anh"
+    ],
+    "GradeRange": "10-12",
+    "StudentCode": "",
+    "Grade": ""
+  }
+]
